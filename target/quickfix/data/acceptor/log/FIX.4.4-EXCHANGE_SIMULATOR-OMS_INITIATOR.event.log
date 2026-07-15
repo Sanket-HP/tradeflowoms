@@ -1,0 +1,10 @@
+20260715-10:03:56: Session FIX.4.4:EXCHANGE_SIMULATOR->OMS_INITIATOR schedule is daily, 00:00:00-UTC - 00:00:00-UTC
+20260715-10:03:56: Created session: FIX.4.4:EXCHANGE_SIMULATOR->OMS_INITIATOR
+20260715-10:03:59: Accepting session FIX.4.4:EXCHANGE_SIMULATOR->OMS_INITIATOR from /127.0.0.1:55953
+20260715-10:03:59: Acceptor heartbeat set to 30 seconds
+20260715-10:03:59: Logon contains ResetSeqNumFlag=Y, resetting sequence numbers to 1
+20260715-10:03:59: Received logon
+20260715-10:03:59: Responding to Logon request
+20260715-10:18:10: Received logout request
+20260715-10:18:10: Sent logout response
+20260715-10:18:10: Disconnecting: Received logout request

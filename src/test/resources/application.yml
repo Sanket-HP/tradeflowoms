@@ -1,0 +1,30 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:tradeflow_db;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+
+quickfix:
+  enabled: false # Disable FIX engine socket bindings during unit tests
+  initiator:
+    config-path: quickfix/oms-initiator.cfg
+  acceptor:
+    config-path: quickfix/exchange-acceptor.cfg
+
+# Custom JWT configuration properties
+jwt:
+  secret: dHJhZGVmbG93LW9tcy1zZWNyZXQta2V5LXdpdGgtbWluaW11bS0yNTYtYml0LXN0cmVuZ3RoLXJlcXVpcmVtZW50Cg==
+  expiration-ms: 3600000 # 1 hour
+  refresh-expiration-ms: 604800000 # 7 days

@@ -1,0 +1,41 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: tradeflow-postgres
+    ports:
+      - "5433:5432"
+    environment:
+      POSTGRES_DB: tradeflow_db
+      POSTGRES_USER: tradeflow_user
+      POSTGRES_PASSWORD: tradeflow_pass
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tradeflow_user -d tradeflow_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  tradeflow-oms:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: tradeflow-oms-app
+    ports:
+      - "8080:8080"
+      - "9876:9876"
+    environment:
+      - DB_HOST=postgres
+      - DB_PORT=5432
+      - DB_NAME=tradeflow_db
+      - DB_USER=tradeflow_user
+      - DB_PASS=tradeflow_pass
+      - SPRING_PROFILES_ACTIVE=prod
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  pgdata:

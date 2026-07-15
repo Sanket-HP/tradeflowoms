@@ -1,0 +1,10 @@
+20260715-10:03:57: Session FIX.4.4:OMS_INITIATOR->EXCHANGE_SIMULATOR schedule is daily, 00:00:00-UTC - 00:00:00-UTC
+20260715-10:03:57: Created session: FIX.4.4:OMS_INITIATOR->EXCHANGE_SIMULATOR
+20260715-10:03:57: Configured socket addresses for session: [localhost/127.0.0.1:9876]
+20260715-10:03:57: MINA session created: local=/127.0.0.1:55953, class org.apache.mina.transport.socket.nio.NioSocketSession, remote=localhost/127.0.0.1:9876
+20260715-10:03:59: Initiated logon request
+20260715-10:03:59: Logon contains ResetSeqNumFlag=Y, resetting sequence numbers to 1
+20260715-10:03:59: Received logon
+20260715-10:18:10: Initiated logout request
+20260715-10:18:10: Received logout response
+20260715-10:18:10: Disconnecting: Received logout response

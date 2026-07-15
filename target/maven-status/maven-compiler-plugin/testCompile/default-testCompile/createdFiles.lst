@@ -1,0 +1,7 @@
+com\tradeflow\oms\order\OrderRepositoryTest.class
+com\tradeflow\oms\order\OrderServiceTest.class
+com\tradeflow\oms\fix\OmsInitiatorAppTest.class
+com\tradeflow\oms\auth\AuthControllerTest.class
+com\tradeflow\oms\fix\FixMessageBuilderTest.class
+com\tradeflow\oms\order\OrderControllerTest.class
+com\tradeflow\oms\auth\AuthFlowIntegrationTest.class

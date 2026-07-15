@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.tradeflow.oms.order.OrderRepositoryTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.199 s -- in com.tradeflow.oms.order.OrderRepositoryTest
